@@ -109,13 +109,6 @@ setInterval(updateCountdown, 1000);
 ================================== */
 
 const messages = [
-
-    "Day 9 ❤️ Only nine days left! Every day brings me closer to celebrating you.",
-
-    "Day 8 🌷 If I could give you one thing, it would be the ability to see yourself through my eyes.",
-
-    "Day 7 💗 Your smile is my favourite thing in this world.",
-
     "Day 6 🍫 You are sweeter than every KitKat in the world!",
 
     "Day 5 ❤️ I hope your dreams become bigger and your happiness never ends.",
